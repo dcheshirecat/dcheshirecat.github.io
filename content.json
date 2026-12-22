@@ -1,0 +1,52 @@
+{
+  "name": "Daniel Wolfson Landau",
+  "intro": "Graphic designer. There is a room behind every door, so go in.",
+
+  "aboutTitle": "The person with the keys",
+  "about": [
+    "I’m Daniel, a graphic designer working across branding and logos, app design, posters and illustration.",
+    "I also design and build my own apps and games, from the first sketch to the thing on your phone."
+  ],
+
+  "contactTitle": "Hiring? Say hello.",
+  "email": "daniellandau19@gmail.com",
+  "phone": "",
+
+  "posters": [
+    {
+      "title": "Breaking the rules of the game",
+      "images": ["flyer.webp"],
+      "text": [
+        "A flyer for a talk on getting into high-tech with a disability, presented by Enter Tel Aviv and the Gaming Career Club.",
+        "I designed it during my internship at Enter in 2026. The character illustration is from Canva."
+      ]
+    }
+  ],
+
+  "apps": [
+    {
+      "title": "Dini’s Money Jar",
+      "images": ["jar-1.webp", "jar-2.webp", "jar-3.webp"],
+      "text": [
+        "A budgeting app in shekels. Fun money sits in a jar that empties as you spend it, next to a daily spending calendar and a running balance.",
+        "Screens show sample data."
+      ]
+    },
+    {
+      "title": "Chore Champion",
+      "images": ["chore-1.webp", "chore-2.webp", "chore-3.webp"],
+      "text": [
+        "A chore tracker where every chore gets its own emoji and color, with flexible schedules, reminders and a monthly calendar.",
+        "Screens show sample data."
+      ]
+    },
+    {
+      "title": "Seed & Sigil",
+      "images": ["tarot-1.webp", "tarot-2.webp", "tarot-3.webp", "tarot-4.webp"],
+      "text": [
+        "A tarot companion with readings, card lessons, moon phases, a journal and a cupboard for herbs and crystals.",
+        "Screens show sample data. The tarot cards were drawn by Pamela Colman Smith in 1909."
+      ]
+    }
+  ]
+}
