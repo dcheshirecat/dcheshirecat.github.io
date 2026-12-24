@@ -1,32 +1,83 @@
 {
   "name": "Daniel Wolfson Landau",
-  "intro": "Graphic designer. There is a room behind every door, so go in.",
-
-  "aboutTitle": "The person with the keys",
-  "about": [
-    "I’m Daniel, a graphic designer working across branding and logos, app design, posters and illustration.",
-    "I also design and build my own apps and games, from the first sketch to the thing on your phone."
+  "intro": "Graphic designer working in branding, apps, posters and illustration. Open a door to step inside the work.",
+  "siteTitle": "Why a cabinet?",
+  "site": [
+    "Cabinets of curiosities were collections of things worth a closer look, so I shaped my portfolio like one. Each door leads to a room built around one kind of design: logos hang in a sign painter’s workshop, posters on a city street at night, illustrations in a greenhouse, and apps run on arcade machines.",
+    "The rooms reward curiosity. Lamps switch off, joysticks change the screens, flowers grow when you water them, and every piece opens to show the story behind it.",
+    "I set the concept, style and structure, and developed the illustrations and code with Claude, an AI tool."
   ],
-
-  "contactTitle": "Hiring? Say hello.",
+  "aboutTitle": "About me",
+  "about": [
+    "I’m Daniel, a graphic designer who trained at Shenkar College. As an intern at Enter Digital Studio I designed for clients, planned social media content and worked with the studio team on projects that joined the two.",
+    "I also design and build my own apps, including a budgeting jar, a chore tracker and a tarot companion. Making them taught me to think past the single screen: what someone needs first, what can wait, and what makes them want to come back.",
+    "I like work that is clear at first glance and has something to discover at the second."
+  ],
+  "photo": "",
+  "facts": [
+    {
+      "label": "Education",
+      "text": "Practical Engineer in Graphic Design, Shenkar College"
+    },
+    {
+      "label": "Experience",
+      "text": "Graphic design intern, Enter Digital Studio"
+    },
+    {
+      "label": "Tools",
+      "text": "Photoshop, Illustrator, InDesign and Canva"
+    },
+    {
+      "label": "Languages",
+      "text": "English and Hebrew, both at native level"
+    }
+  ],
+  "contactTitle": "Let’s work together",
+  "contactText": "I’m looking for a design role where I can keep making things that are useful and fun to use.",
   "email": "daniellandau19@gmail.com",
   "phone": "",
-
-  "posters": [
+  "linkedin": "https://www.linkedin.com/in/daniel-wolfson-landau-681595240",
+  "branding": [
     {
-      "title": "Breaking the rules of the game",
-      "images": ["flyer.webp"],
+      "title": "Yama v’Kedma",
+      "images": [
+        "yama-vkedma.webp"
+      ],
       "text": [
-        "A flyer for a talk on getting into high-tech with a disability, presented by Enter Tel Aviv and the Gaming Career Club.",
-        "I designed it during my internship at Enter in 2026. The character illustration is from Canva."
+        "A bilingual logo that gives Hebrew and English equal weight, with two blue whales swimming along one line that ties the words together.",
+        "The name means “westward and eastward”, and its first word comes from the Hebrew for sea."
       ]
     }
   ],
-
+  "posters": [
+    {
+      "title": "Breaking the rules of the game",
+      "images": [
+        "flyer.webp"
+      ],
+      "text": [
+        "A flyer for a talk on getting into high-tech with a disability, presented by Enter Tel Aviv and the Gaming Career Club.",
+        "I designed it during my internship at Enter. The character illustration is from Canva."
+      ]
+    },
+    {
+      "title": "Taste of Chicago",
+      "images": [
+        "taste-of-chicago.webp"
+      ],
+      "text": [
+        "A poster design for the Taste of Chicago food festival. A hand lifts a chocolate and vanilla swirl above the city skyline, and the spoon cuts through the lettering to tie picture and title together."
+      ]
+    }
+  ],
   "apps": [
     {
       "title": "Dini’s Money Jar",
-      "images": ["jar-1.webp", "jar-2.webp", "jar-3.webp"],
+      "images": [
+        "jar-1.webp",
+        "jar-2.webp",
+        "jar-3.webp"
+      ],
       "text": [
         "A budgeting app in shekels. Fun money sits in a jar that empties as you spend it, next to a daily spending calendar and a running balance.",
         "Screens show sample data."
@@ -34,7 +85,11 @@
     },
     {
       "title": "Chore Champion",
-      "images": ["chore-1.webp", "chore-2.webp", "chore-3.webp"],
+      "images": [
+        "chore-1.webp",
+        "chore-2.webp",
+        "chore-3.webp"
+      ],
       "text": [
         "A chore tracker where every chore gets its own emoji and color, with flexible schedules, reminders and a monthly calendar.",
         "Screens show sample data."
@@ -42,10 +97,26 @@
     },
     {
       "title": "Seed & Sigil",
-      "images": ["tarot-1.webp", "tarot-2.webp", "tarot-3.webp", "tarot-4.webp"],
+      "images": [
+        "tarot-1.webp",
+        "tarot-2.webp",
+        "tarot-3.webp",
+        "tarot-4.webp"
+      ],
       "text": [
         "A tarot companion with readings, card lessons, moon phases, a journal and a cupboard for herbs and crystals.",
         "Screens show sample data. The tarot cards were drawn by Pamela Colman Smith in 1909."
+      ]
+    }
+  ],
+  "illustration": [
+    {
+      "title": "Girl in pastel",
+      "images": [
+        "girl-pastel.webp"
+      ],
+      "text": [
+        "A portrait in pastel on grey paper, with turquoise lips and earrings set against a yellow top."
       ]
     }
   ]

@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <title>Daniel Wolfson Landau</title>
-<meta name="claude:search" content="A graphic design portfolio built as a hand-painted cabinet of curiosities. Visitors open doors for branding, app design, posters and illustration; the posters door zooms into a night street with work taped to a brick wall, and the app door into an arcade where each machine plays an app’s screens. Inky outlines, painted wood and bold yellow, cobalt, red and pink. Also known as a designer portfolio website.">
+<meta name="claude:search" content="A graphic design portfolio built as a hand-painted cabinet of curiosities, with a bio and contact details below it. Visitors open doors into rooms: logos hang as signs in a paint workshop, posters hang on a night street, apps play on arcade machines and illustrations hang in a greenhouse with butterflies. Bold yellow, cobalt, red and pink. Also known as a designer portfolio website.">
 <meta name="description" content="Graphic design portfolio of Daniel Wolfson Landau: branding and logos, app design, posters and illustration.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Shrikhand&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Gabarito:wght@600;800&family=Figtree:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light;--gold:#ffc21a;--blue:#2546d8;--red:#ee3524;--pink:#ff9ac4;--ink:#1c1440;--paper:#fff6e6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--gold);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Londrina Solid",Impact,sans-serif;font-weight:900;line-height:.98;margin:0;text-wrap:balance}
-h2{font-size:clamp(42px,6vw,64px)}p{margin:0}a{color:inherit}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:21px;letter-spacing:-.01em}p{margin:0}a{color:inherit}[hidden]{display:none!important}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 img{display:block;-webkit-user-drag:none}
 :focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px var(--ink)}
-.btn{min-height:46px;padding:0 18px;border:3px solid var(--ink);border-radius:14px 18px 12px 20px/18px 12px 20px 14px;background:var(--paper);color:var(--ink);font-weight:700}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
+.btn.solid{background:var(--ink);color:#fff}
 .wrap{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -25,15 +26,15 @@ img{display:block;-webkit-user-drag:none}
 <body>
 
 <style>
-#home{position:relative;background:url(wall.webp) 0 0/600px;overflow:hidden}
+#home{position:relative;background:linear-gradient(#ffc21ab8,#ffc21ab8),url(wall.webp) 0 0/600px;overflow:hidden}
 #home::after{content:"";position:absolute;inset:auto 0 0;height:clamp(110px,15vw,170px);background:url(floor.webp) 50% 0/cover;border-top:6px solid var(--ink)}
 #home .wrap{position:relative;z-index:1;padding-block:26px 34px}
 header{text-align:center}
-h1{font:400 clamp(38px,6.3vw,80px)/1.02 Shrikhand,"Londrina Solid",serif;color:var(--blue);text-shadow:.035em .045em 0 var(--ink)}
-.lead{font-size:20px;margin:14px auto 0;max-width:34ch}
-nav{display:flex;gap:26px;margin-top:44px;border-top:3px solid #fff;padding-top:14px}nav a{padding:10px 0;font-weight:700;text-underline-offset:5px}
-#say{margin-top:4px;font-weight:700;min-height:1.6em}
-.cab{position:relative;container-type:inline-size;width:min(100%,560px);margin:min(20%,118px) auto 0;aspect-ratio:1000/1184}
+h1{font-size:clamp(42px,6.6vw,84px);letter-spacing:-.035em}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin:14px auto 18px;max-width:46ch;text-wrap:balance}
+
+#say{margin-top:10px;font-weight:700}#say:empty{display:none}
+.cab{position:relative;container-type:inline-size;width:min(100%,560px);margin:min(32%,164px) auto 0;aspect-ratio:1000/1184}
 .cab>img{position:absolute;inset:0;width:100%}
 .toy{position:absolute;padding:0;border:0;background:none;transform-origin:50% 100%}.toy img{width:100%}
 .toy.go{animation:wob .7s}@keyframes wob{20%{transform:rotate(-9deg)}45%{transform:rotate(7deg)}70%{transform:rotate(-4deg)}}
@@ -59,36 +60,43 @@ nav{display:flex;gap:26px;margin-top:44px;border-top:3px solid #fff;padding-top:
     <button class="toy hop" id="bird" aria-label="Make the bird hop" style="left:41%;bottom:108.6%;width:16%"><img src="bird.webp" alt=""></button>
     <button class="toy" id="brushes" aria-label="Shake the brushes" style="left:76%;bottom:99%;width:16%"><img src="brushes.webp" alt=""></button>
     <img src="cabinet.webp" alt="">
-    <div class="slot" style="left:9.5%;top:11.4%"><button class="door" data-room="branding"><img src="door-brand.webp" alt=""><span>Branding and logos</span></button></div>
+    <div class="slot" style="left:9.5%;top:11.4%;--v:url(workshop.webp) 26% 45%/330%"><button class="door" data-room="branding"><img src="door-brand.webp" alt=""><span>Branding and logos</span></button></div>
     <div class="slot" style="left:52%;top:11.4%;--v:url(arcade.webp) 26% 45%/330%"><button class="door" data-room="apps"><img src="door-app.webp" alt=""><span>App design</span></button></div>
     <div class="slot" style="left:9.5%;top:51.1%;--v:url(street.webp) 26% 40%/310%"><button class="door" data-room="posters"><img src="door-post.webp" alt=""><span>Posters</span></button></div>
-    <div class="slot" style="left:52%;top:51.1%"><button class="door" data-room="illustration"><img src="door-ill.webp" alt=""><span>Illustration</span></button></div>
+    <div class="slot" style="left:52%;top:51.1%;--v:url(greenhouse.webp) 24% 60%/330%"><button class="door" data-room="illustration"><img src="door-ill.webp" alt=""><span>Illustration</span></button></div>
   </div>
 </div></main>
 
 <style>
-.about{background:var(--pink);border-top:6px solid var(--ink)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 60px;padding-block:clamp(48px,7vw,92px)}
-.about p{font-size:clamp(19px,2.1vw,23px);line-height:1.45;max-width:36em}.about p+p{margin-top:16px}
-footer{background:var(--blue);color:#fff;border-top:6px solid var(--ink)}
-footer .wrap{padding-block:clamp(48px,7vw,92px)}
-.big{display:inline-block;margin:18px 0 26px;font-size:clamp(20px,4.6vw,44px);font-weight:700;text-underline-offset:8px;text-decoration-thickness:3px;overflow-wrap:anywhere}
-footer .btn{background:var(--gold)}
-@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+section.band .wrap,footer .wrap{padding-block:clamp(52px,7vw,96px)}
+.band{background:#fff}.idea{background:var(--pink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 64px}
+.txt p{font-size:clamp(18px,1.6vw,20px);line-height:1.6;max-width:62ch}.txt p+p{margin-top:18px}
+.me img{width:100%;max-width:340px;aspect-ratio:4/5;object-fit:cover;margin-top:28px;border:14px solid var(--blue);border-radius:8px;outline:3px solid var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin:38px 0 0;padding-top:28px;border-top:2px solid var(--ink)}
+dt{font-weight:700}dd{margin:2px 0 0;color:#4b4470}
+footer{background:var(--blue);color:#fff}
+footer p{margin-top:14px;font-size:19px;max-width:44ch}
+.big{display:inline-block;margin:22px 0 26px;font-size:clamp(20px,4.2vw,40px);font-weight:700;text-underline-offset:8px;text-decoration-thickness:3px;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;border-top:2px solid #ffffff70}nav a{padding:10px 0;font-weight:600;text-underline-offset:5px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){dl{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="about" id="about"><div class="wrap">
-  <h2 id="aboutTitle">The person with the keys</h2>
-  <div id="aboutText">
-    <p>I’m Daniel, a graphic designer working across branding and logos, app design, posters and illustration.</p>
-    <p>I also design and build my own apps and games, from the first sketch to the thing on your phone.</p>
-  </div>
+<section class="band idea" id="idea"><div class="wrap two">
+  <h2 id="siteTitle"></h2><div class="txt" id="siteText"></div>
+</div></section>
+<section class="band" id="about"><div class="wrap two">
+  <div class="me"><h2 id="aboutTitle"></h2><img id="photo" alt="" hidden></div>
+  <div><div class="txt" id="aboutText"></div><dl id="facts"></dl></div>
 </div></section>
 <footer id="contact"><div class="wrap">
-  <h2 id="contactTitle">Hiring? Say hello.</h2>
+  <h2 id="contactTitle">Contact</h2><p id="contactText"></p>
   <div><a class="big" id="mail" href="mailto:daniellandau19@gmail.com">daniellandau19@gmail.com</a><br><a class="big" id="tel" hidden></a></div>
-  <button class="btn" id="copy">Copy email</button>
-  <nav aria-label="Main"><a href="#work">Cabinet</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="acts"><button class="btn" id="copy">Copy email</button><a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn profile</a></div>
+  <nav aria-label="Main"><a href="#work">Cabinet</a><a href="#idea">About this site</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></footer>
+
 
 <style>
 .room{position:fixed;inset:0;z-index:10;background:#101654;visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s}
@@ -97,6 +105,24 @@ footer .btn{background:var(--gold)}
 .scene{--h:max(100vh,52.7vw);--u:calc(var(--h)/1000);position:relative;height:var(--h);width:calc(var(--u)*1900);background:url(street.webp) 0 0/100% 100%}
 @supports(height:100dvh){.scene{--h:max(100dvh,52.7vw)}}
 .scene>*{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--t)*var(--u))}
+.scene.shop{background-image:url(workshop.webp)}.scene>.board{height:auto}
+.board{border:calc(var(--u)*30) solid #2546d8!important;border-image:url(board.webp) 80 fill stretch!important;border-radius:calc(var(--u)*14);box-shadow:0 calc(var(--u)*10) calc(var(--u)*16) #0b083060;transform-origin:50% -60%;animation:sway 6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-.9deg)}50%{transform:rotate(.9deg)}}
+.board img{width:100%;height:auto;mix-blend-mode:multiply}
+.board::before,.board::after{content:"";position:absolute;z-index:-1;bottom:calc(100% + var(--u)*22);height:calc(var(--u)*105);width:calc(var(--u)*9);background:repeating-linear-gradient(#f3c64a 0 calc(var(--u)*9),var(--ink) 0 calc(var(--u)*13));border-radius:9px}.board::before{left:10%}.board::after{right:10%}
+.tin img{width:100%}.tin.go{animation:wob .6s}
+.glyph{background:var(--ink-c,#fff);-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%;transition:background .5s;pointer-events:none}.glyph img{width:100%;height:100%;mix-blend-mode:multiply}
+.scene.glass{background-image:url(greenhouse.webp)}.scene>.framed{height:auto}
+.framed{border:calc(var(--u)*34) solid #ffc21a!important;border-image:url(frame.webp) 100 stretch!important;filter:drop-shadow(0 calc(var(--u)*10) calc(var(--u)*10) #0b083070);transition:transform .3s;transform-origin:50% -40%}
+.framed img{width:100%;height:auto}.framed::before,.framed::after{content:"";position:absolute;z-index:-1;bottom:calc(100% + var(--u)*24);height:calc(var(--u)*165);width:calc(var(--u)*6);background:#5b3413;border:calc(var(--u)*1.5) solid var(--ink)}.framed::before{left:16%}.framed::after{right:16%}
+@media(hover:hover){.framed:hover{transform:rotate(1.2deg)}}
+.fly img{width:100%;animation:flap .3s infinite alternate}.fly{animation:drift 11s ease-in-out infinite}.fly.go{animation:loop 1.8s ease-in-out}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(-12deg)}30%{transform:translate(70%,-60%) rotate(14deg)}65%{transform:translate(-40%,-110%) rotate(-20deg)}}
+@keyframes loop{25%{transform:translate(160%,-160%) rotate(50deg)}50%{transform:translate(40%,-330%) rotate(-30deg)}75%{transform:translate(-140%,-150%) rotate(-60deg)}}
+#bug img{width:100%}#bug{animation:crawl 14s linear infinite}@keyframes crawl{0%,4%{transform:none}46%{transform:translateX(300%)}50%,54%{transform:translateX(300%) scaleX(-1)}96%{transform:scaleX(-1)}}
+#can img,#bloom{width:100%}#can{transform-origin:60% 80%}#can.go{animation:pour 2.2s ease-in-out}@keyframes pour{25%,75%{transform:translate(-6%,-95%) rotate(-38deg)}}
+#bloom{width:calc(var(--w)*var(--u));transform-origin:50% 100%;transform:scale(.55);transition:transform 1.2s cubic-bezier(.3,1.6,.5,1) .7s;pointer-events:none}#bloom.up{transform:scale(1.12)}
+.drip{pointer-events:none;border-radius:60% 60% 60% 60%/80% 80% 50% 50%;background:#46b8e8;border:1.5px solid var(--ink);opacity:0}.go~.drip{animation:drip .4s linear .6s 3}@keyframes drip{0%{opacity:1;transform:none}100%{opacity:1;transform:translateY(500%)}}
 .scene.arcade{background-image:url(arcade.webp)}
 .scene>.poster{height:auto}
 .scene button{padding:0;border:0;background:none}
@@ -125,16 +151,16 @@ footer .btn{background:var(--gold)}
 .stick img{position:absolute;left:50%;bottom:20%;width:70%;translate:-50%;transform-origin:50% 95%;transition:transform .15s}.stick.go img{animation:tilt .35s}@keyframes tilt{40%{transform:rotate(26deg)}}
 .claw{overflow:hidden}.scene .claw img{position:absolute;top:0;left:27%;width:46.6%;transform:translateY(-34%)}.claw.go img{animation:drop 2.4s ease-in-out}@keyframes drop{20%{transform:translate(28%,-34%)}50%,60%{transform:translate(28%,10%)}85%{transform:translate(28%,-34%)}}
 .hud{position:absolute;inset:0 0 auto;display:flex;align-items:center;gap:16px;padding:12px max(12px,2vw);pointer-events:none}.hud *{pointer-events:auto}
-.back{white-space:nowrap}.hud h2{white-space:nowrap;color:#fff;font-size:clamp(28px,7.6vw,40px);pointer-events:none;text-shadow:0 3px 0 var(--ink)}
+.back{white-space:nowrap}.hud h2{font-family:"Londrina Solid",Impact,sans-serif;font-weight:900;letter-spacing:0;white-space:nowrap;color:#fff;font-size:clamp(28px,7.6vw,40px);pointer-events:none;-webkit-text-stroke:7px var(--ink);paint-order:stroke fill}
 .hint{position:absolute;left:50%;translate:-50%;width:max-content;max-width:calc(100% - 24px);bottom:12px;padding:7px 16px;border-radius:14px;background:#1c1440e0;text-align:center;color:#fff;font-weight:700;font-size:15px;line-height:1.35;pointer-events:none}
-dialog{width:min(1000px,100vw - 20px);max-height:calc(100dvh - 20px);padding:0;border:5px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog{width:min(1000px,100vw - 20px);max-height:calc(100dvh - 20px);padding:0;border:3px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0b0830cc}
 .piece{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
-.piece img{width:100%;height:auto}.piece div{padding:28px clamp(18px,3vw,36px) 32px}.piece h2{font-size:clamp(38px,5vw,56px)}.piece p{margin-top:14px}
+.piece img{width:100%;height:auto}.piece div{padding:28px clamp(18px,3vw,36px) 32px}.piece h2{font-size:clamp(30px,4vw,44px)}.piece p{margin-top:14px}
 .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px clamp(16px,3vw,36px);background:var(--pink)}
 .reel img{flex:none;width:min(270px,66vw);height:auto;scroll-snap-align:center;border:5px solid var(--ink);border-radius:26px}
 .piece.many{grid-template-columns:minmax(0,1fr)}
-.cls{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:8px;background:var(--paper);border-bottom:4px solid var(--ink)}
+.cls{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:8px;background:var(--paper);border-bottom:2px solid var(--ink)}
 @media(max-width:700px){.piece{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="room" id="room-posters" data-at="622" aria-label="Posters" inert>
@@ -165,6 +191,29 @@ dialog::backdrop{background:#0b0830cc}
   <p class="hint">Use a joystick to change screens. Tap a screen to look closer.</p>
 </section>
 
+<section class="room" id="room-illustration" data-at="611" aria-label="Illustration" inert>
+  <div class="walk" tabindex="0" aria-label="Greenhouse">
+    <div class="scene glass" id="glass">
+      <img id="bloom" src="bloom.webp" alt="" style="--x:1512;--y:474;--w:116;--t:190">
+      <button id="can" aria-label="Water the flower" style="--x:1650;--y:611;--w:172;--t:135"><img src="can.webp" alt=""></button>
+      <div class="drip" style="--x:1590;--y:500;--w:9;--t:15"></div><div class="drip" style="--x:1572;--y:512;--w:8;--t:14;animation-delay:.75s"></div>
+    </div>
+  </div>
+  <div class="hud"><button class="btn back">Back to the cabinet</button><h2>Illustration</h2></div>
+  <p class="hint">Tap a picture to look closer. Try the butterflies and the watering can.</p>
+</section>
+
+<section class="room" id="room-branding" data-at="614" aria-label="Branding and logos" inert>
+  <div class="walk" tabindex="0" aria-label="Sign painter’s workshop">
+    <div class="scene shop" id="shopfloor">
+      <div class="glyph" style="--m:url(letter-a.webp);--x:592;--y:586;--w:124;--t:136"><img src="letter-a.webp" alt=""></div>
+      <div class="glyph" style="--m:url(letter-alef.webp);--x:716;--y:586;--w:124;--t:136"><img src="letter-alef.webp" alt=""></div>
+    </div>
+  </div>
+  <div class="hud"><button class="btn back">Back to the cabinet</button><h2>Branding</h2></div>
+  <p class="hint">Tap a sign to look closer. Tap a paint tin to repaint the letters.</p>
+</section>
+
 <dialog id="dlg" aria-labelledby="dt">
   <div class="cls"><button class="btn" id="close">Close</button></div>
   <div class="piece" id="piece"></div>
@@ -186,9 +235,13 @@ catch(e){$("say").textContent="The projects could not load. Check content.json: 
 // Words
 if(C.name){$("name").textContent=C.name;document.title=C.name}
 if(C.intro)$("intro").textContent=C.intro;
-if(C.aboutTitle)$("aboutTitle").textContent=C.aboutTitle;
-if(C.about)$("aboutText").replaceChildren(...list(C.about).map(t=>el("p",{textContent:t})));
-if(C.contactTitle)$("contactTitle").textContent=C.contactTitle;
+const fill=(id,v)=>{if(v)$(id).textContent=v},paras=(id,v)=>$(id).replaceChildren(...list(v).map(t=>el("p",{textContent:t})));
+fill("siteTitle",C.siteTitle);paras("siteText",C.site);
+fill("aboutTitle",C.aboutTitle);paras("aboutText",C.about);
+$("facts").replaceChildren(...list(C.facts).map(f=>el("div",{},el("dt",{textContent:f.label}),el("dd",{textContent:f.text}))));
+if(C.photo){$("photo").src=C.photo;$("photo").alt="Portrait of "+C.name;$("photo").hidden=false}
+fill("contactTitle",C.contactTitle);fill("contactText",C.contactText);
+if(C.linkedin){$("linkedin").href=C.linkedin;$("linkedin").hidden=false}
 if(C.email){$("mail").textContent=C.email;$("mail").href="mailto:"+C.email}
 if(C.phone){$("tel").hidden=false;$("tel").textContent=C.phone;$("tel").href="tel:"+C.phone.replace(/[^+\d]/g,"")}
 
@@ -221,6 +274,25 @@ list(C.apps).slice(0,3).forEach((p,i)=>{const x=380+i*410,im=list(p.images);let 
   stick.setAttribute("aria-label","Next screen of "+p.title);
   const pads=place(el("button",{onclick:next,tabIndex:-1}),x+190,650,134,62);pads.setAttribute("aria-hidden","true");
   $("hall").append(sign,crt,stick,pads)});
+// Branding: up to three signs hang in the workshop
+const SIGNS=[[394,236,440],[884,236,330],[1244,236,300]];
+list(C.branding).slice(0,3).forEach((p,i)=>{const[x,y,w]=SIGNS[i];
+  const b=place(el("button",{className:"board",onclick:()=>show(p)},el("img",{src:list(p.images)[0]||"",alt:""})),x,y,w,0);
+  b.style.animationDelay=-i*2+"s";b.setAttribute("aria-label","Look closely at "+p.title);$("shopfloor").append(b)});
+[["red","#ff5a48"],["blue","#5b7bff"],["yellow","#ffc21a"]].forEach(([n,c],i)=>{
+  const b=place(el("button",{className:"tin"},el("img",{src:`tin-${n}.webp`,alt:""})),376+i*70,647,66,76);b.setAttribute("aria-label",`Paint the letters ${n}`);
+  b.onclick=()=>{poke(b);document.querySelectorAll(".glyph").forEach(g=>g.style.setProperty("--ink-c",c))};$("shopfloor").append(b)});
+
+// Illustrations: up to three hang in the greenhouse
+const HOOKS=[[432,238,358],[868,262,300],[1226,240,278]];
+list(C.illustration).slice(0,3).forEach((p,i)=>{const[x,y,w]=HOOKS[i];
+  const b=place(el("button",{className:"framed",onclick:()=>show(p)},el("img",{src:list(p.images)[0]||"",alt:""})),x,y,w,0);
+  b.setAttribute("aria-label","Look closely at "+p.title);$("glass").append(b)});
+[["butterfly",372,650,74],["butterfly-blue",760,300,62],["butterfly",1130,640,58]].forEach(([n,x,y,w])=>{
+  const b=place(el("button",{className:"fly"},el("img",{src:n+".webp",alt:""})),x,y,w,w);b.setAttribute("aria-label","Startle the butterfly");b.onclick=()=>poke(b);
+  b.onanimationend=()=>b.classList.remove("go");$("glass").append(b)});
+{const b=place(el("button",{id:"bug"},el("img",{src:"bug.webp",alt:""})),470,212,44,33);b.setAttribute("aria-label","Ladybird");b.onclick=()=>poke(b.firstChild);b.firstChild.className="toy hop";b.firstChild.style.position="static";$("glass").append(b)}
+$("can").onclick=()=>{poke($("can"));$("bloom").classList.remove("up");setTimeout(()=>$("bloom").classList.add("up"),30)};
 $("claw").onclick=()=>poke($("claw"));
 document.querySelectorAll(".toy").forEach(b=>b.onclick=()=>poke(b));
 
@@ -229,7 +301,7 @@ const doors=[...document.querySelectorAll(".door")];
 let inside=null,door=null,busy=false;
 doors.forEach(d=>d.onclick=async()=>{
   if($("room-"+d.dataset.room)){location.hash=d.dataset.room;return}
-  d.classList.add("ajar");$("say").textContent=d.innerText.trim()+" is still being painted. Try Posters or App design.";
+  d.classList.add("ajar");
   await wait(1100);d.classList.remove("ajar")});
 function centre(){const w=inside.querySelector(".walk");w.scrollLeft=w.scrollWidth*inside.dataset.at/1900-w.clientWidth/2}
 async function enter(name){
@@ -250,7 +322,7 @@ async function leave(){
   home.style.cssText="";door.classList.remove("open");
   document.documentElement.style.overflow="";inside=null;busy=false;
   door.focus({preventScroll:true});route()}
-function route(){if(busy)return;const r=$("room-"+location.hash.slice(1));if(r===inside)return;inside?leave():enter(location.hash.slice(1))}
+function route(){if(busy)return;const r=$("room-"+location.hash.slice(1));if(r===inside)return;if(!inside&&!r)return;inside?leave():enter(location.hash.slice(1))}
 addEventListener("hashchange",route);
 document.querySelectorAll(".back").forEach(b=>b.onclick=()=>{location.hash="work"});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&inside&&!dlg.open)location.hash="work"});
