@@ -26,8 +26,8 @@ img{display:block;-webkit-user-drag:none}
 <body>
 
 <style>
-#home{position:relative;background:linear-gradient(#ffc53a00,#ffc53a00),url(wall.webp) 50% 0/800px;overflow:hidden}
-#home::after{content:"";position:absolute;inset:auto 0 0;height:clamp(110px,15vw,170px);background:url(floor.webp) 50% 0/cover;box-shadow:0 -6px 12px #1b124730}
+#home{position:relative;background:linear-gradient(#ffc53a00,#ffc53a00),url(wall.webp?v=5) 50% 0/800px;overflow:hidden}
+#home::after{content:"";position:absolute;inset:auto 0 0;height:clamp(110px,15vw,170px);background:url(floor.webp?v=5) 50% 0/cover;box-shadow:0 -6px 12px #1b124730}
 #home .wrap{position:relative;z-index:1;padding-block:26px 34px}
 header{text-align:center}
 h1{font-size:clamp(44px,7vw,92px);font-weight:300;letter-spacing:-.045em}
@@ -55,15 +55,15 @@ h1{font-size:clamp(44px,7vw,92px);font-weight:300;letter-spacing:-.045em}
     <p id="say" role="status"></p>
   </header>
   <div class="cab" id="cab">
-    <button class="toy" id="globe" aria-label="Rock the globe" style="left:7%;bottom:99%;width:17%"><img src="globe.webp" alt=""></button>
-    <button class="toy" id="books" aria-label="Nudge the books" style="left:36%;bottom:99%;width:27%"><img src="books.webp" alt=""></button>
-    <button class="toy hop" id="bird" aria-label="Make the bird hop" style="left:41%;bottom:108.6%;width:16%"><img src="bird.webp" alt=""></button>
-    <button class="toy" id="brushes" aria-label="Shake the brushes" style="left:76%;bottom:99%;width:16%"><img src="brushes.webp" alt=""></button>
-    <img src="cabinet.webp" alt="">
-    <div class="slot" style="left:9.5%;top:11.4%;--v:url(workshop.webp) 26% 45%/330%"><button class="door" data-room="branding"><img src="door-brand.webp" alt=""><span>Branding and logos</span></button></div>
-    <div class="slot" style="left:52%;top:11.4%;--v:url(arcade.webp) 26% 45%/330%"><button class="door" data-room="apps"><img src="door-app.webp" alt=""><span>App design</span></button></div>
-    <div class="slot" style="left:9.5%;top:51.1%;--v:url(street.webp) 26% 40%/310%"><button class="door" data-room="posters"><img src="door-post.webp" alt=""><span>Posters</span></button></div>
-    <div class="slot" style="left:52%;top:51.1%;--v:url(greenhouse.webp) 24% 60%/330%"><button class="door" data-room="illustration"><img src="door-ill.webp" alt=""><span>Illustration</span></button></div>
+    <button class="toy" id="globe" aria-label="Rock the globe" style="left:7%;bottom:99%;width:17%"><img src="globe.webp?v=5" alt=""></button>
+    <button class="toy" id="books" aria-label="Nudge the books" style="left:36%;bottom:99%;width:27%"><img src="books.webp?v=5" alt=""></button>
+    <button class="toy hop" id="bird" aria-label="Make the bird hop" style="left:41%;bottom:108.6%;width:16%"><img src="bird.webp?v=5" alt=""></button>
+    <button class="toy" id="brushes" aria-label="Shake the brushes" style="left:76%;bottom:99%;width:16%"><img src="brushes.webp?v=5" alt=""></button>
+    <img src="cabinet.webp?v=5" alt="">
+    <div class="slot" style="left:9.5%;top:11.4%;--v:url(workshop.webp?v=5) 26% 45%/330%"><button class="door" data-room="branding"><img src="door-brand.webp?v=5" alt=""><span>Branding and logos</span></button></div>
+    <div class="slot" style="left:52%;top:11.4%;--v:url(arcade.webp?v=5) 26% 45%/330%"><button class="door" data-room="apps"><img src="door-app.webp?v=5" alt=""><span>App design</span></button></div>
+    <div class="slot" style="left:9.5%;top:51.1%;--v:url(street.webp?v=5) 26% 40%/310%"><button class="door" data-room="posters"><img src="door-post.webp?v=5" alt=""><span>Posters</span></button></div>
+    <div class="slot" style="left:52%;top:51.1%;--v:url(greenhouse.webp?v=5) 24% 60%/330%"><button class="door" data-room="illustration"><img src="door-ill.webp?v=5" alt=""><span>Illustration</span></button></div>
   </div>
 </div></main>
 
@@ -102,18 +102,18 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
 .room{position:fixed;inset:0;z-index:10;background:#101654;visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s}
 .room.on{visibility:visible;opacity:1;transition-delay:0s}
 .walk{position:absolute;inset:0;overflow:auto hidden;overscroll-behavior:contain}
-.scene{--h:max(100vh,52.7vw);--u:calc(var(--h)/1000);position:relative;height:var(--h);width:calc(var(--u)*1900);background:url(street.webp) 0 0/100% 100%}
+.scene{--h:max(100vh,52.7vw);--u:calc(var(--h)/1000);position:relative;height:var(--h);width:calc(var(--u)*1900);background:url(street.webp?v=5) 0 0/100% 100%}
 @supports(height:100dvh){.scene{--h:max(100dvh,52.7vw)}}
 .scene>*{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--t)*var(--u))}
-.scene.shop{background-image:url(workshop.webp)}.scene>.board{height:auto}
-.board{border:calc(var(--u)*30) solid #2f5bea!important;border-image:url(board.webp) 80 fill stretch!important;border-radius:calc(var(--u)*14);box-shadow:0 calc(var(--u)*10) calc(var(--u)*16) #0b083060;transform-origin:50% -60%;animation:sway 6s ease-in-out infinite}
+.scene.shop{background-image:url(workshop.webp?v=5)}.scene>.board{height:auto}
+.board{border:calc(var(--u)*30) solid #2f5bea!important;border-image:url(board.webp?v=5) 80 fill stretch!important;border-radius:calc(var(--u)*14);box-shadow:0 calc(var(--u)*10) calc(var(--u)*16) #0b083060;transform-origin:50% -60%;animation:sway 6s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-.9deg)}50%{transform:rotate(.9deg)}}
 .board img{width:100%;height:auto;mix-blend-mode:multiply}
 .board::before,.board::after{content:"";position:absolute;z-index:-1;bottom:calc(100% + var(--u)*22);height:calc(var(--u)*105);width:calc(var(--u)*9);background:repeating-linear-gradient(#f3c64a 0 calc(var(--u)*9),#c98a2e 0 calc(var(--u)*13));border-radius:9px}.board::before{left:10%}.board::after{right:10%}
 .tin img{width:100%}.tin.go{animation:wob .6s}
 .glyph{background:var(--ink-c,#fff);-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%;transition:background .5s;pointer-events:none}.glyph img{width:100%;height:100%;mix-blend-mode:multiply}
-.scene.glass{background-image:url(greenhouse.webp)}.scene>.framed{height:auto}
-.framed{border:calc(var(--u)*34) solid #ffc21a!important;border-image:url(frame.webp) 100 stretch!important;filter:drop-shadow(0 calc(var(--u)*10) calc(var(--u)*10) #0b083070);transition:transform .3s;transform-origin:50% -40%}
+.scene.glass{background-image:url(greenhouse.webp?v=5)}.scene>.framed{height:auto}
+.framed{border:calc(var(--u)*34) solid #ffc21a!important;border-image:url(frame.webp?v=5) 100 stretch!important;filter:drop-shadow(0 calc(var(--u)*10) calc(var(--u)*10) #0b083070);transition:transform .3s;transform-origin:50% -40%}
 .framed img{width:100%;height:auto}.framed::before,.framed::after{content:"";position:absolute;z-index:-1;bottom:calc(100% + var(--u)*24);height:calc(var(--u)*165);width:calc(var(--u)*6);background:#5b3413;box-shadow:0 2px 3px #1b124744}.framed::before{left:16%}.framed::after{right:16%}
 @media(hover:hover){.framed:hover{transform:rotate(1.2deg)}}
 .fly img{width:100%;animation:flap .3s infinite alternate}.fly{animation:drift 11s ease-in-out infinite}.fly.go{animation:loop 1.8s ease-in-out}
@@ -123,7 +123,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
 #can img,#bloom{width:100%}#can{transform-origin:60% 80%}#can.go{animation:pour 2.2s ease-in-out}@keyframes pour{25%,75%{transform:translate(-6%,-95%) rotate(-38deg)}}
 #bloom{width:calc(var(--w)*var(--u));transform-origin:50% 100%;transform:scale(.55);transition:transform 1.2s cubic-bezier(.3,1.6,.5,1) .7s;pointer-events:none}#bloom.up{transform:scale(1.12)}
 .drip{pointer-events:none;border-radius:60% 60% 60% 60%/80% 80% 50% 50%;background:#46b8e8;border:0;opacity:0}.go~.drip{animation:drip .4s linear .6s 3}@keyframes drip{0%{opacity:1;transform:none}100%{opacity:1;transform:translateY(500%)}}
-.scene.arcade{background-image:url(arcade.webp)}
+.scene.arcade{background-image:url(arcade.webp?v=5)}
 .scene>.poster{height:auto}
 .scene button{padding:0;border:0;background:none}
 .pool{background:radial-gradient(closest-side,#ffd76acc,#ffb84a55 45%,#ffb84a00);mix-blend-mode:overlay;pointer-events:none;transition:opacity .25s}
@@ -174,7 +174,7 @@ dialog::backdrop{background:#0b0830cc}
       <button id="shop" aria-label="Switch the shop light" style="--x:1516;--y:426;--w:228;--t:310"></button>
       <button class="lamp" id="l1" aria-label="Switch the first street lamp" aria-pressed="true" style="--x:322;--y:42;--w:112;--t:164"></button>
       <button class="lamp" id="l2" aria-label="Switch the second street lamp" aria-pressed="true" style="--x:1368;--y:42;--w:112;--t:164"></button>
-      <button id="cat" aria-label="Pet the cat" style="--x:560;--y:112;--w:106;--t:119"><img class="bd" src="cat.webp" alt=""><img class="tl" src="tail.webp" alt=""></button>
+      <button id="cat" aria-label="Pet the cat" style="--x:560;--y:112;--w:106;--t:119"><img class="bd" src="cat.webp?v=5" alt=""><img class="tl" src="tail.webp?v=5" alt=""></button>
       <div class="moth" style="--x:330;--y:90;--w:20;--t:16"><svg viewBox="0 0 20 16"><path d="M10 9C7 0 0 0 1 6s6 7 9 4c3 3 8 2 9-4s-6-6-9 3z" fill="#fff6e6" stroke="#231d52" stroke-width="1.5"/></svg></div>
       <div class="moth" style="--x:300;--y:150;--w:15;--t:12;animation-duration:3.7s;animation-direction:reverse"><svg viewBox="0 0 20 16"><path d="M10 9C7 0 0 0 1 6s6 7 9 4c3 3 8 2 9-4s-6-6-9 3z" fill="#ff9ac4" stroke="#231d52" stroke-width="1.5"/></svg></div>
     </div>
@@ -185,7 +185,7 @@ dialog::backdrop{background:#0b0830cc}
 
 <section class="room" id="room-apps" data-at="550" aria-label="App design" inert>
   <div class="walk" tabindex="0" aria-label="Arcade">
-    <div class="scene arcade" id="hall"><button class="claw" id="claw" aria-label="Play the claw machine" style="--x:1606;--y:300;--w:232;--t:308"><img src="claw.webp" alt=""></button></div>
+    <div class="scene arcade" id="hall"><button class="claw" id="claw" aria-label="Play the claw machine" style="--x:1606;--y:300;--w:232;--t:308"><img src="claw.webp?v=5" alt=""></button></div>
   </div>
   <div class="hud"><button class="btn back">Back to the cabinet</button><h2>App design</h2></div>
   <p class="hint">Use a joystick to change screens. Tap a screen to look closer.</p>
@@ -194,8 +194,8 @@ dialog::backdrop{background:#0b0830cc}
 <section class="room" id="room-illustration" data-at="611" aria-label="Illustration" inert>
   <div class="walk" tabindex="0" aria-label="Greenhouse">
     <div class="scene glass" id="glass">
-      <img id="bloom" src="bloom.webp" alt="" style="--x:1512;--y:474;--w:116;--t:190">
-      <button id="can" aria-label="Water the flower" style="--x:1650;--y:611;--w:172;--t:135"><img src="can.webp" alt=""></button>
+      <img id="bloom" src="bloom.webp?v=5" alt="" style="--x:1512;--y:474;--w:116;--t:190">
+      <button id="can" aria-label="Water the flower" style="--x:1650;--y:611;--w:172;--t:135"><img src="can.webp?v=5" alt=""></button>
       <div class="drip" style="--x:1590;--y:500;--w:9;--t:15"></div><div class="drip" style="--x:1572;--y:512;--w:8;--t:14;animation-delay:.75s"></div>
     </div>
   </div>
@@ -206,8 +206,8 @@ dialog::backdrop{background:#0b0830cc}
 <section class="room" id="room-branding" data-at="614" aria-label="Branding and logos" inert>
   <div class="walk" tabindex="0" aria-label="Sign painter’s workshop">
     <div class="scene shop" id="shopfloor">
-      <div class="glyph" style="--m:url(letter-a.webp);--x:592;--y:586;--w:124;--t:136"><img src="letter-a.webp" alt=""></div>
-      <div class="glyph" style="--m:url(letter-alef.webp);--x:716;--y:586;--w:124;--t:136"><img src="letter-alef.webp" alt=""></div>
+      <div class="glyph" style="--m:url(letter-a.webp?v=5);--x:592;--y:586;--w:124;--t:136"><img src="letter-a.webp?v=5" alt=""></div>
+      <div class="glyph" style="--m:url(letter-alef.webp?v=5);--x:716;--y:586;--w:124;--t:136"><img src="letter-alef.webp?v=5" alt=""></div>
     </div>
   </div>
   <div class="hud"><button class="btn back">Back to the cabinet</button><h2>Branding</h2></div>
@@ -270,7 +270,7 @@ list(C.apps).slice(0,3).forEach((p,i)=>{const x=380+i*410,im=list(p.images);let 
   crt.setAttribute("aria-label","Look closely at "+p.title);
   const sign=place(el("div",{className:"sign",textContent:p.title}),x+22,178,296,68);
   const next=()=>{if(!im.length)return;n=(n+1)%im.length;pic.src=im[n];poke(crt);poke(stick)};
-  const stick=place(el("button",{className:"stick",onclick:next},el("img",{src:"stick.webp",alt:""})),x+38,588,100,126);
+  const stick=place(el("button",{className:"stick",onclick:next},el("img",{src:"stick.webp?v=5",alt:""})),x+38,588,100,126);
   stick.setAttribute("aria-label","Next screen of "+p.title);
   const pads=place(el("button",{onclick:next,tabIndex:-1}),x+190,650,134,62);pads.setAttribute("aria-hidden","true");
   $("hall").append(sign,crt,stick,pads)});
@@ -280,7 +280,7 @@ list(C.branding).slice(0,3).forEach((p,i)=>{const[x,y,w]=SIGNS[i];
   const b=place(el("button",{className:"board",onclick:()=>show(p)},el("img",{src:list(p.images)[0]||"",alt:""})),x,y,w,0);
   b.style.animationDelay=-i*2+"s";b.setAttribute("aria-label","Look closely at "+p.title);$("shopfloor").append(b)});
 [["red","#ff6a55"],["blue","#5f84ff"],["yellow","#ffcf52"]].forEach(([n,c],i)=>{
-  const b=place(el("button",{className:"tin"},el("img",{src:`tin-${n}.webp`,alt:""})),376+i*70,647,66,76);b.setAttribute("aria-label",`Paint the letters ${n}`);
+  const b=place(el("button",{className:"tin"},el("img",{src:`tin-${n}.webp?v=5`,alt:""})),376+i*70,647,66,76);b.setAttribute("aria-label",`Paint the letters ${n}`);
   b.onclick=()=>{poke(b);document.querySelectorAll(".glyph").forEach(g=>g.style.setProperty("--ink-c",c))};$("shopfloor").append(b)});
 
 // Illustrations: up to three hang in the greenhouse
@@ -289,9 +289,9 @@ list(C.illustration).slice(0,3).forEach((p,i)=>{const[x,y,w]=HOOKS[i];
   const b=place(el("button",{className:"framed",onclick:()=>show(p)},el("img",{src:list(p.images)[0]||"",alt:""})),x,y,w,0);
   b.setAttribute("aria-label","Look closely at "+p.title);$("glass").append(b)});
 [["butterfly",372,650,74],["butterfly-blue",760,300,62],["butterfly",1130,640,58]].forEach(([n,x,y,w])=>{
-  const b=place(el("button",{className:"fly"},el("img",{src:n+".webp",alt:""})),x,y,w,w);b.setAttribute("aria-label","Startle the butterfly");b.onclick=()=>poke(b);
+  const b=place(el("button",{className:"fly"},el("img",{src:n+".webp?v=5",alt:""})),x,y,w,w);b.setAttribute("aria-label","Startle the butterfly");b.onclick=()=>poke(b);
   b.onanimationend=()=>b.classList.remove("go");$("glass").append(b)});
-{const b=place(el("button",{id:"bug"},el("img",{src:"bug.webp",alt:""})),470,212,44,33);b.setAttribute("aria-label","Ladybird");b.onclick=()=>poke(b.firstChild);b.firstChild.className="toy hop";b.firstChild.style.position="static";$("glass").append(b)}
+{const b=place(el("button",{id:"bug"},el("img",{src:"bug.webp?v=5",alt:""})),470,212,44,33);b.setAttribute("aria-label","Ladybird");b.onclick=()=>poke(b.firstChild);b.firstChild.className="toy hop";b.firstChild.style.position="static";$("glass").append(b)}
 $("can").onclick=()=>{poke($("can"));$("bloom").classList.remove("up");setTimeout(()=>$("bloom").classList.add("up"),30)};
 $("claw").onclick=()=>poke($("claw"));
 document.querySelectorAll(".toy").forEach(b=>b.onclick=()=>poke(b));
