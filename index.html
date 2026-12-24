@@ -62,7 +62,7 @@ h1{font-size:clamp(44px,7vw,92px);font-weight:300;letter-spacing:-.045em}
     <img src="cabinet.webp?v=5" alt="">
     <div class="slot" style="left:9.5%;top:11.4%;--v:url(workshop.webp?v=5) 26% 45%/330%"><button class="door" data-room="branding"><img src="door-brand.webp?v=5" alt=""><span>Branding and logos</span></button></div>
     <div class="slot" style="left:52%;top:11.4%;--v:url(arcade.webp?v=5) 26% 45%/330%"><button class="door" data-room="apps"><img src="door-app.webp?v=5" alt=""><span>App design</span></button></div>
-    <div class="slot" style="left:9.5%;top:51.1%;--v:url(street.webp?v=5) 26% 40%/310%"><button class="door" data-room="posters"><img src="door-post.webp?v=5" alt=""><span>Posters</span></button></div>
+    <div class="slot" style="left:9.5%;top:51.1%;--v:url(street.webp?v=6) 26% 40%/310%"><button class="door" data-room="posters"><img src="door-post.webp?v=5" alt=""><span>Posters</span></button></div>
     <div class="slot" style="left:52%;top:51.1%;--v:url(greenhouse.webp?v=5) 24% 60%/330%"><button class="door" data-room="illustration"><img src="door-ill.webp?v=5" alt=""><span>Illustration</span></button></div>
   </div>
 </div></main>
@@ -102,7 +102,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
 .room{position:fixed;inset:0;z-index:10;background:#101654;visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s}
 .room.on{visibility:visible;opacity:1;transition-delay:0s}
 .walk{position:absolute;inset:0;overflow:auto hidden;overscroll-behavior:contain}
-.scene{--h:max(100vh,52.7vw);--u:calc(var(--h)/1000);position:relative;height:var(--h);width:calc(var(--u)*1900);background:url(street.webp?v=5) 0 0/100% 100%}
+.scene{--h:max(100vh,52.7vw);--u:calc(var(--h)/1000);position:relative;height:var(--h);width:calc(var(--u)*1900);background:url(street.webp?v=6) 0 0/100% 100%}
 @supports(height:100dvh){.scene{--h:max(100dvh,52.7vw)}}
 .scene>*{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--t)*var(--u))}
 .scene.shop{background-image:url(workshop.webp?v=5)}.scene>.board{height:auto}
