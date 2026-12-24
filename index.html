@@ -72,7 +72,7 @@ section.band .wrap,footer .wrap{padding-block:clamp(52px,7vw,96px)}
 .band{background:#fff}.idea{background:var(--pink)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 64px}
 .txt p{font-size:clamp(18px,1.6vw,20px);line-height:1.6;max-width:62ch}.txt p+p{margin-top:18px}
-.me img{width:100%;max-width:340px;aspect-ratio:4/5;object-fit:cover;margin-top:28px;border:14px solid var(--blue);border-radius:8px;outline:3px solid var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.me img{width:100%;height:auto;border:12px solid var(--blue);border-radius:8px;outline:3px solid var(--ink)}figure{margin:30px 3px 0;max-width:460px}figcaption{margin-top:12px;font-size:16px;color:#4b4470}
 dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin:38px 0 0;padding-top:28px;border-top:2px solid var(--ink)}
 dt{font-weight:700}dd{margin:2px 0 0;color:#4b4470}
 footer{background:var(--blue);color:#fff}
@@ -87,7 +87,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
   <h2 id="siteTitle"></h2><div class="txt" id="siteText"></div>
 </div></section>
 <section class="band" id="about"><div class="wrap two">
-  <div class="me"><h2 id="aboutTitle"></h2><img id="photo" alt="" hidden></div>
+  <div class="me"><h2 id="aboutTitle"></h2><figure id="fig" hidden><img id="photo" alt=""><figcaption id="photoCaption"></figcaption></figure></div>
   <div><div class="txt" id="aboutText"></div><dl id="facts"></dl></div>
 </div></section>
 <footer id="contact"><div class="wrap">
@@ -239,7 +239,7 @@ const fill=(id,v)=>{if(v)$(id).textContent=v},paras=(id,v)=>$(id).replaceChildre
 fill("siteTitle",C.siteTitle);paras("siteText",C.site);
 fill("aboutTitle",C.aboutTitle);paras("aboutText",C.about);
 $("facts").replaceChildren(...list(C.facts).map(f=>el("div",{},el("dt",{textContent:f.label}),el("dd",{textContent:f.text}))));
-if(C.photo){$("photo").src=C.photo;$("photo").alt="Portrait of "+C.name;$("photo").hidden=false}
+if(C.photo){$("photo").src=C.photo;$("photo").alt=C.photoAlt||"Portrait of "+C.name;$("fig").hidden=false;fill("photoCaption",C.photoCaption)}
 fill("contactTitle",C.contactTitle);fill("contactText",C.contactText);
 if(C.linkedin){$("linkedin").href=C.linkedin;$("linkedin").hidden=false}
 if(C.email){$("mail").textContent=C.email;$("mail").href="mailto:"+C.email}
