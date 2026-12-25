@@ -103,7 +103,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
 <footer id="contact"><div class="wrap">
   <h2 id="contactTitle">Contact</h2><p id="contactText"></p>
   <div><a class="big" id="mail" href="mailto:daniellandau19@gmail.com">daniellandau19@gmail.com</a><br><a class="big" id="tel" hidden></a></div>
-  <div class="acts"><button class="btn" id="copy">Copy email</button><a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn profile</a></div>
+  <div class="acts"><a class="btn" id="resume" download hidden>Download résumé</a><button class="btn" id="copy">Copy email</button><a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn profile</a></div>
   <nav aria-label="Main"><a href="#work">Cabinet</a><a href="#idea">About this site</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></footer>
 
@@ -256,6 +256,7 @@ $("facts").replaceChildren(...list(C.facts).map(f=>el("div",{},el("dt",{textCont
 if(C.photo){$("photo").src=C.photo;$("photo").alt=C.photoAlt||"Portrait of "+C.name;$("fig").hidden=false;fill("photoCaption",C.photoCaption)}
 fill("contactTitle",C.contactTitle);fill("contactText",C.contactText);
 if(C.linkedin){$("linkedin").href=C.linkedin;$("linkedin").hidden=false}
+if(C.resume){$("resume").href=C.resume;$("resume").hidden=false}
 if(C.email){$("mail").textContent=C.email;$("mail").href="mailto:"+C.email}
 if(C.phone){$("tel").hidden=false;$("tel").textContent=C.phone;$("tel").href="tel:"+C.phone.replace(/[^+\d]/g,"")}
 
