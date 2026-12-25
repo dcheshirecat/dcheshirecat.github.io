@@ -199,21 +199,22 @@
     {
       "title": "Learn Tigrinya",
       "images": [
-        "tigrinya-1.webp",
-        "tigrinya-2.webp",
-        "tigrinya-3.webp",
-        "tigrinya-4.webp",
-        "tigrinya-5.webp"
+        "learn-tigrinya-1.webp",
+        "learn-tigrinya-2.webp",
+        "learn-tigrinya-3.webp",
+        "learn-tigrinya-4.webp",
+        "learn-tigrinya-5.webp"
       ],
       "text": [
         "I wanted to learn Tigrinya to connect with my local community and to take my passion for social activism further, so I built an app to help me do it. Tigrinya is the language of Eritrea and of Ethiopia’s Tigray region.",
-        "A path of 65 short lessons starts with greetings and moves on to numbers, family and food. Along the way there are flashcards, quizzes, listening practice and conversations, plus sections on the script, grammar and Eritrean culture.",
-        "The welcome screen and the word cards give the Ge’ez letters the most space, in gold and cream on a dark background. Each card shows the word on its own first, then turns over to give the meaning and how to say it."
+        "A path of 65 short lessons starts with greetings and moves on to numbers, family and food. Along the way there are flashcards, quizzes, stories and conversations, plus the full Ge’ez alphabet to explore and trace.",
+        "Learning also raises a pet. Points from lessons hatch an egg into an animal native to Eritrea, like Harmaz the elephant, who then needs food and play. The warm gold, orange and cream on black keep the Ge’ez letters easy to read.",
+        "Screens show a sample learner."
       ],
       "video": {
-        "src": "tigrinya.mp4",
-        "poster": "tigrinya-video.webp",
-        "label": "Silent recording of Learn Tigrinya: opening the lesson path, turning over word cards and answering a quiz."
+        "src": "learn-tigrinya.mp4",
+        "poster": "learn-tigrinya-video.webp",
+        "label": "Silent recording of Learn Tigrinya: visiting an egg, answering two quiz questions to hatch it, then feeding and playing with the baby elephant."
       }
     }
   ],
