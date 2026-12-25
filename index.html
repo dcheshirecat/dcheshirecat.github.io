@@ -171,6 +171,8 @@ dialog::backdrop{background:#0b0830cc}
 .piece img{width:100%;height:auto}.piece div{padding:28px clamp(18px,3vw,36px) 32px}.piece .en{margin-top:22px;padding:16px 18px;border-radius:12px;background:#fff3cf}.piece .en h3{font-weight:600;font-size:17px}.piece .en p{margin-top:4px}.piece .en h3+p{margin-top:8px}.piece h2{font-size:clamp(30px,4vw,44px)}.piece p{margin-top:14px}
 .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px clamp(16px,3vw,36px);background:var(--pink)}
 .reel img{flex:none;width:min(270px,66vw);height:auto;scroll-snap-align:center;border:5px solid var(--ink);border-radius:26px;box-shadow:0 10px 20px #1b124740}
+.piece .steps{grid-column:1/-1;padding:28px clamp(18px,3vw,36px) 36px;background:#e6f3fb}.steps h3{font-size:28px;font-weight:400;letter-spacing:-.03em}.steps>p{max-width:66ch}
+.piece .drafts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;padding:0;margin-top:22px}.drafts figure{margin:0;max-width:none}.drafts img{border-radius:10px}.drafts figcaption{margin-top:8px}
 .piece .stack{margin:0;max-width:none;padding:0}.stack img+img{border-top:1px solid #231d5226}.piece.many{grid-template-columns:minmax(0,1fr)}
 .cls{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:8px;background:var(--paper);border-bottom:1px solid #231d5226}
 @media(max-width:700px){.piece{grid-template-columns:minmax(0,1fr)}}
@@ -267,6 +269,8 @@ function show(p){
   $("piece").className="piece"+(many?" many":"");
   const reel=el("div",{className:"reel",tabIndex:0},...pics);reel.setAttribute("aria-label","Screens");
   $("piece").replaceChildren(...(many?[reel]:im.length>1?[el("figure",{className:"stack"},...pics)]:pics),words);
+  if(p.process)$("piece").append(el("section",{className:"steps"},el("h3",{textContent:p.process.title}),...list(p.process.text).map(t=>el("p",{textContent:t})),
+    el("div",{className:"drafts"},...list(p.process.images).map(d=>el("figure",{},el("img",{src:d.src,alt:"Draft: "+d.caption}),el("figcaption",{textContent:d.caption}))))));
   dlg.showModal();dlg.scrollTop=0}
 $("close").onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 

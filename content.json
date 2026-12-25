@@ -51,7 +51,31 @@
         "The logo comes in two bilingual versions, Hebrew with English and Hebrew with Arabic. Each language gets equal weight, and two blue whales swim along the line that ties the words together.",
         "The name means “westward and eastward”. In old Hebrew, “yama” is literally “toward the sea”, which is where the whales come from. I wanted them to bring up the feeling of people coming together."
       ],
-      "stack": true
+      "stack": true,
+      "process": {
+        "title": "How it developed",
+        "text": [
+          "In these drafts of the Hebrew and Arabic version, arrows at the ends of the line pointed west and east. I tried it with one whale or none, and in different blues. The final logo drops the arrows, adds a second whale and draws the Arabic in a finer line."
+        ],
+        "images": [
+          {
+            "src": "yama-draft-arrows.webp",
+            "caption": "Arrows, no whale"
+          },
+          {
+            "src": "yama-draft-whale.webp",
+            "caption": "Two arrows and one whale"
+          },
+          {
+            "src": "yama-draft-one-arrow.webp",
+            "caption": "A single arrow"
+          },
+          {
+            "src": "yama-draft-blues.webp",
+            "caption": "A whale in light blue and navy"
+          }
+        ]
+      }
     },
     {
       "title": "Iftar save the date",
