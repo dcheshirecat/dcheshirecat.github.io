@@ -10,7 +10,7 @@
   "aboutTitle": "About me",
   "about": [
     "I’m Daniel, a graphic designer who trained at Shenkar College. As an intern at Enter Digital Studio I designed for clients, planned social media content and worked with the studio team on projects that joined the two.",
-    "I also design and build my own apps, including a budgeting jar, a chore tracker and a tarot companion. Making them taught me to think past the single screen: what someone needs first, what can wait, and what makes them want to come back.",
+    "I also design and build my own apps, including a budgeting jar, a chore tracker and a Tigrinya language course. Making them taught me to think past the single screen: what someone needs first, what can wait, and what makes them want to come back.",
     "I like work that is clear at first glance and has something to discover at the second."
   ],
   "photo": "daniel-3.webp",
@@ -190,17 +190,18 @@
       ]
     },
     {
-      "title": "Seed & Sigil",
+      "title": "Learn Tigrinya",
       "images": [
-        "tarot-1.webp",
-        "tarot-2.webp",
-        "tarot-3.webp",
-        "tarot-4.webp"
+        "tigrinya-1.webp",
+        "tigrinya-2.webp",
+        "tigrinya-3.webp",
+        "tigrinya-4.webp",
+        "tigrinya-5.webp"
       ],
       "text": [
-        "This began as a fun exercise: could I make an app for my own spiritual practice?",
-        "A tarot companion with readings, card lessons, moon phases, a journal and a cupboard for herbs and crystals.",
-        "Screens show sample data. The tarot cards were drawn by Pamela Colman Smith in 1909."
+        "An app for learning Tigrinya, the language of Eritrea and of Ethiopia’s Tigray region.",
+        "A path of 65 short lessons starts with greetings and moves on to numbers, family and food. Along the way there are flashcards, quizzes, listening practice and conversations, plus sections on the script, grammar and Eritrean culture.",
+        "The welcome screen and the word cards give the Ge’ez letters the most space, in gold and cream on a dark background. Each card shows the word on its own first, then turns over to give the meaning and how to say it."
       ]
     }
   ],
