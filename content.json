@@ -162,15 +162,21 @@
     {
       "title": "Dini’s Money Jar",
       "images": [
-        "jar-1.webp",
-        "jar-2.webp",
-        "jar-3.webp"
+        "money-jar-1.webp",
+        "money-jar-2.webp",
+        "money-jar-3.webp",
+        "money-jar-4.webp"
       ],
       "text": [
         "I wanted a budgeting app that was free, accurate, and easy to use and understand.",
-        "A budgeting app in shekels. Fun money sits in a jar that empties as you spend it, next to a daily spending calendar and a running balance.",
+        "A budgeting app in shekels. Fun money lives in a jar with a face: its coins go down and its mood changes as you spend. A calendar shades each day by how much was spent, and every savings goal gets a jar of its own, with confetti when it is full.",
         "Screens show sample data."
-      ]
+      ],
+      "video": {
+        "src": "money-jar.mp4",
+        "poster": "money-jar-video.webp",
+        "label": "Silent recording of Dini’s Money Jar: logging 45 shekels of fun spending, checking the calendar and filling a savings goal, which sets off confetti."
+      }
     },
     {
       "title": "Chore Champion",
