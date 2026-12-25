@@ -183,7 +183,12 @@
         "I made this to help me stay organized and focused on my daily tasks, through the day and across the week.",
         "A chore tracker where every chore gets its own emoji and color, with flexible schedules, reminders and a monthly calendar.",
         "Screens show sample data."
-      ]
+      ],
+      "video": {
+        "src": "chore.mp4",
+        "poster": "chore-video.webp",
+        "label": "Silent recording of Chore Champion: ticking off two chores, adding a new one with its own emoji and color, and finding it on the calendar."
+      }
     },
     {
       "title": "Learn Tigrinya",
