@@ -5,6 +5,15 @@
 <title>Daniel Wolfson Landau</title>
 <meta name="claude:search" content="A graphic design portfolio built as a cut-paper and pastel cabinet of curiosities, with a bio and contact details below it. Visitors open doors into rooms: logos hang as signs in a paint workshop, posters hang on a night street, apps play on arcade machines and illustrations hang in a greenhouse with butterflies. Bold yellow, cobalt, red and pink. Also known as a designer portfolio website.">
 <meta name="description" content="Graphic design portfolio of Daniel Wolfson Landau: branding and logos, app design, posters and illustration.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dcheshirecat.github.io/">
+<meta property="og:title" content="Daniel Wolfson Landau, graphic designer">
+<meta property="og:description" content="Branding, apps, posters and illustration. Open a door to step inside the work.">
+<meta property="og:image" content="https://dcheshirecat.github.io/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A blue cut-paper cabinet with four colorful doors, next to the name Daniel Wolfson Landau.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&display=swap">
 <style>
@@ -26,15 +35,16 @@ img{display:block;-webkit-user-drag:none}
 <body>
 
 <style>
-#home{position:relative;background:linear-gradient(#ffc53a00,#ffc53a00),url(wall.webp?v=5) 50% 0/800px;overflow:hidden}
+#home{position:relative;background:linear-gradient(#ffc53a00,#ffc53a00),url(wall.webp?v=6) 50% 0/1200px;overflow:hidden}
 #home::after{content:"";position:absolute;inset:auto 0 0;height:clamp(110px,15vw,170px);background:url(floor.webp?v=5) 50% 0/cover;box-shadow:0 -6px 12px #1b124730}
-#home .wrap{position:relative;z-index:1;padding-block:26px 34px}
+#home .wrap{position:relative;z-index:1;padding-block:22px 30px}
 header{text-align:center}
-h1{font-size:clamp(44px,7vw,92px);font-weight:300;letter-spacing:-.045em}
-.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin:14px auto 18px;max-width:46ch;text-wrap:balance}
+h1{font-size:clamp(44px,min(7vw,9.5vh),92px);font-weight:300;letter-spacing:-.045em}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin:10px auto 12px;max-width:46ch;text-wrap:balance}
+@media(min-width:1000px){.lead{max-width:none}}
 
 #say{margin-top:10px;font-weight:700}#say:empty{display:none}
-.cab{position:relative;container-type:inline-size;width:min(100%,560px);margin:min(32%,164px) auto 0;aspect-ratio:1000/1184}
+.cab{position:relative;container-type:inline-size;--cw:min(100%,560px,max(380px,(100vh - 158px)/1.33));width:var(--cw);margin:calc(var(--cw)*.293) auto 0;aspect-ratio:1000/1184}
 .cab>img{position:absolute;inset:0;width:100%}
 .toy{position:absolute;padding:0;border:0;background:none;transform-origin:50% 100%}.toy img{width:100%}
 .toy.go{animation:wob .7s}@keyframes wob{20%{transform:rotate(-9deg)}45%{transform:rotate(7deg)}70%{transform:rotate(-4deg)}}
@@ -151,15 +161,17 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:56px;padding-top:16px;bo
 .stick img{position:absolute;left:50%;bottom:20%;width:70%;translate:-50%;transform-origin:50% 95%;transition:transform .15s}.stick.go img{animation:tilt .35s}@keyframes tilt{40%{transform:rotate(26deg)}}
 .claw{overflow:hidden}.scene .claw img{position:absolute;top:0;left:27%;width:46.6%;transform:translateY(-34%)}.claw.go img{animation:drop 2.4s ease-in-out}@keyframes drop{20%{transform:translate(28%,-34%)}50%,60%{transform:translate(28%,10%)}85%{transform:translate(28%,-34%)}}
 .hud{position:absolute;inset:0 0 auto;display:flex;align-items:center;gap:16px;padding:12px max(12px,2vw);pointer-events:none}.hud *{pointer-events:auto}
+.pager{position:absolute;left:50%;translate:-50%;bottom:74px;display:flex;align-items:center;gap:4px;padding:4px;border-radius:16px;background:#fff;box-shadow:0 2px 0 #1b124726,0 5px 10px #1b124733;font-weight:600;white-space:nowrap}
+.pager button{width:48px;height:44px;padding:0;border:0;border-radius:12px;background:var(--gold);display:grid;place-items:center}.pager svg{width:20px}.pager span{min-width:5.2em;text-align:center}
 .back{white-space:nowrap}.hud h2{white-space:nowrap;color:var(--ink);background:#fff;border-radius:12px;padding:0 18px;line-height:48px;font-size:22px;font-weight:500;letter-spacing:-.02em;box-shadow:0 2px 0 #1b124726,0 5px 10px #1b124733;pointer-events:none}
 .hint{position:absolute;left:50%;translate:-50%;width:max-content;max-width:calc(100% - 24px);bottom:12px;padding:7px 16px;border-radius:14px;background:#231d52e0;text-align:center;color:#fff;font-weight:700;font-size:15px;line-height:1.35;pointer-events:none}
 dialog{width:min(1000px,100vw - 20px);max-height:calc(100dvh - 20px);padding:0;border:0;border-radius:18px;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0b0830cc}
 .piece{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
-.piece img{width:100%;height:auto}.piece div{padding:28px clamp(18px,3vw,36px) 32px}.piece h2{font-size:clamp(30px,4vw,44px)}.piece p{margin-top:14px}
+.piece img{width:100%;height:auto}.piece div{padding:28px clamp(18px,3vw,36px) 32px}.piece .en{margin-top:22px;padding:16px 18px;border-radius:12px;background:#fff3cf}.piece .en h3{font-weight:600;font-size:17px}.piece .en p{margin-top:4px}.piece .en h3+p{margin-top:8px}.piece h2{font-size:clamp(30px,4vw,44px)}.piece p{margin-top:14px}
 .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px clamp(16px,3vw,36px);background:var(--pink)}
 .reel img{flex:none;width:min(270px,66vw);height:auto;scroll-snap-align:center;border:5px solid var(--ink);border-radius:26px;box-shadow:0 10px 20px #1b124740}
-.piece.many{grid-template-columns:minmax(0,1fr)}
+.piece .stack{margin:0;max-width:none;padding:0}.stack img+img{border-top:1px solid #231d5226}.piece.many{grid-template-columns:minmax(0,1fr)}
 .cls{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:8px;background:var(--paper);border-bottom:1px solid #231d5226}
 @media(max-width:700px){.piece{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -248,12 +260,13 @@ if(C.phone){$("tel").hidden=false;$("tel").textContent=C.phone;$("tel").href="te
 // Close-up view
 const dlg=$("dlg");
 function show(p){
-  const im=list(p.images),pics=im.map((s,i)=>el("img",{src:s,alt:p.title+(im.length>1?`, screen ${i+1} of ${im.length}`:"")}));
+  const im=list(p.images),many=im.length>1&&!p.stack,pics=im.map((s,i)=>el("img",{src:s,alt:p.title+(im.length>1?`, ${many?"screen":"version"} ${i+1} of ${im.length}`:"")}));
   const words=el("div",{},el("h2",{id:"dt",textContent:p.title}),...list(p.text).map(t=>el("p",{textContent:t})));
+  if(p.english)words.append(el("section",{className:"en"},el("h3",{textContent:"What it says in English"}),...list(p.english).map(t=>el("p",{textContent:t}))));
   if(p.link)words.append(el("p",{},el("a",{href:p.link,target:"_blank",rel:"noopener",textContent:"Visit the project"})));
-  $("piece").className="piece"+(im.length>1?" many":"");
+  $("piece").className="piece"+(many?" many":"");
   const reel=el("div",{className:"reel",tabIndex:0},...pics);reel.setAttribute("aria-label","Screens");
-  $("piece").replaceChildren(...(im.length>1?[reel]:pics),words);
+  $("piece").replaceChildren(...(many?[reel]:im.length>1?[el("figure",{className:"stack"},...pics)]:pics),words);
   dlg.showModal();dlg.scrollTop=0}
 $("close").onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 
@@ -303,7 +316,26 @@ doors.forEach(d=>d.onclick=async()=>{
   if($("room-"+d.dataset.room)){location.hash=d.dataset.room;return}
   d.classList.add("ajar");
   await wait(1100);d.classList.remove("ajar")});
-function centre(){const w=inside.querySelector(".walk");w.scrollLeft=w.scrollWidth*inside.dataset.at/1900-w.clientWidth/2}
+const quick=()=>calm.matches?"auto":"smooth";
+function centre(){const w=inside.querySelector(".walk");w.scrollLeft=w.scrollWidth*inside.dataset.at/1900-w.clientWidth/2;inside.recount?.()}
+
+// Arrows and a count, shown only when some pieces are off screen
+document.querySelectorAll(".room").forEach(room=>{
+  const walk=room.querySelector(".walk"),all=[...room.querySelectorAll(".poster,.crt,.board,.framed")];
+  if(all.length<2)return;
+  const mid=e=>e.offsetLeft+e.offsetWidth/2,most=()=>walk.scrollWidth-walk.clientWidth,to=e=>Math.max(0,Math.min(most(),mid(e)-walk.clientWidth/2));
+  let at=0,goal=null;
+  const label=el("span"),bar=el("div",{className:"pager",hidden:true});label.setAttribute("aria-live","polite");
+  const say=()=>label.textContent=`${at+1} of ${all.length}`;
+  const arrow=(d,name,step)=>{const b=el("button",{innerHTML:`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`,
+    onclick:()=>{at=(at+step+all.length)%all.length;goal=at;say();walk.scrollTo({left:to(all[at]),behavior:quick()})}});b.setAttribute("aria-label",name);return b};
+  bar.append(arrow("M12 4l-6 6 6 6","Previous piece",-1),label,arrow("M8 4l6 6-6 6","Next piece",1));room.append(bar);
+  const near=()=>all.reduce((b,e,i)=>Math.abs(to(e)-walk.scrollLeft)<Math.abs(to(all[b])-walk.scrollLeft)-1?i:b,0);
+  walk.addEventListener("scroll",()=>{if(goal!==null){if(Math.abs(walk.scrollLeft-to(all[goal]))<3)goal=null;return}at=near();say()},{passive:true});
+  for(const t of["pointerdown","wheel","keydown"])walk.addEventListener(t,()=>{goal=null},{passive:true});
+  room.recount=()=>{const l=walk.scrollLeft,r=l+walk.clientWidth;goal=null;at=near();say();
+    bar.hidden=all.every(e=>e.offsetLeft>=l-2&&e.offsetLeft+e.offsetWidth<=r+2)}});
+
 async function enter(name){
   busy=true;inside=$("room-"+name);door=doors.find(x=>x.dataset.room===name);
   const b=door.parentNode.getBoundingClientRect(),h=home.getBoundingClientRect();

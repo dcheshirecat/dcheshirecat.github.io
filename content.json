@@ -43,13 +43,15 @@
     {
       "title": "Yama v’Kedma",
       "images": [
-        "yama-vkedma.webp"
+        "yama-vkedma.webp",
+        "yama-vkedma-arabic.webp"
       ],
       "text": [
         "Client work, designed for the founder of Yama v’Kedma, a new grassroots organization that involves everyday citizens in political decisions and helps them influence the ones that affect their lives.",
-        "A bilingual logo that gives Hebrew and English equal weight, with two blue whales swimming along one line that ties the words together.",
+        "The logo comes in two bilingual versions, Hebrew with English and Hebrew with Arabic. Each language gets equal weight, and two blue whales swim along the line that ties the words together.",
         "The name means “westward and eastward”. In old Hebrew, “yama” is literally “toward the sea”, which is where the whales come from. I wanted them to bring up the feeling of people coming together."
-      ]
+      ],
+      "stack": true
     },
     {
       "title": "Iftar save the date",
@@ -59,6 +61,12 @@
       "text": [
         "A Hebrew save-the-date for the annual iftar of Sawa Shekulo Tov, held during Ramadan in March 2025. Glowing star lanterns shine through a soft cut-out shape on warm yellow, and the same white outline returns in the corner to tie the layout together.",
         "Designed during my internship at Enter Digital Studio. The lantern photo is a free stock image."
+      ],
+      "english": [
+        "Save the date",
+        "The annual iftar of Sawa Shekulo Tov",
+        "Tuesday, 11 March 2025 at 17:00, Ganei Tamra restaurant",
+        "Ramadan Kareem"
       ]
     },
     {
@@ -81,6 +89,11 @@
       "text": [
         "A flyer for a talk on getting into high-tech with a disability, presented by Enter Tel Aviv and the Gaming Career Club.",
         "I designed it during my internship at Enter. The character illustration is from Canva."
+      ],
+      "english": [
+        "Enter Tel Aviv and the Gaming Career Club present",
+        "Breaking the rules of the game: how to get into high-tech with a disability",
+        "A talk at the Enter Tel Aviv hub, 13 December 2026 at 12:00"
       ]
     },
     {
