@@ -242,7 +242,12 @@ const el=(tag,o={},...kids)=>{const e=Object.assign(document.createElement(tag),
 const place=(e,x,y,w,t)=>{e.style.cssText+=`--x:${x};--y:${y};--w:${w};--t:${t}`;return e};
 // Recordings are always silent
 const film=(v,o={})=>{const f=el("video",{src:v.src,poster:v.poster||"",muted:true,defaultMuted:true,loop:true,playsInline:true,...o});f.setAttribute("playsinline","");return f};
-const roll=f=>{f.muted=true;f.play().catch(()=>{})};
+// If a browser refuses to start one by itself, the next touch anywhere starts it
+const stuck=new Set();
+const roll=f=>{f.muted=true;f.play().then(()=>stuck.delete(f),e=>{if(e.name==="NotAllowedError")stuck.add(f)})};
+for(const t of["pointerup","touchend","keydown"])addEventListener(t,()=>stuck.forEach(f=>f.isConnected&&!f.hidden?roll(f):stuck.delete(f)),{passive:true});
+// Tells a recording when it comes into view and when it leaves
+const watch=(e,f)=>{const o=new IntersectionObserver(l=>{const v=l[l.length-1].intersectionRatio;if(v>=.5)f(true);else if(v<.15)f(false)},{threshold:[0,.15,.5]});o.observe(e);return o};
 const list=v=>v==null||v===""?[]:[].concat(v);
 
 let C={};
@@ -272,7 +277,7 @@ function show(p){
   if(p.link)words.append(el("p",{},el("a",{href:p.link,target:"_blank",rel:"noopener",textContent:"Visit the project"})));
   $("piece").className="piece"+(many?" many":"");
   const tape=p.video&&film(p.video,{controls:true,preload:"metadata"});
-  if(tape){tape.setAttribute("aria-label",p.video.label||"Silent recording of "+p.title);if(!calm.matches)roll(tape)}
+  if(tape){tape.setAttribute("aria-label",p.video.label||"Silent recording of "+p.title);if(!calm.matches)watch(tape,v=>{if(!tape.isConnected||!dlg.open)return;v?roll(tape):tape.pause()})}
   const reel=el("div",{className:"reel",tabIndex:0},...(tape?[tape]:[]),...pics);reel.setAttribute("aria-label","Screens");
   $("piece").replaceChildren(...(many?[reel]:im.length>1?[el("figure",{className:"stack"},...pics)]:pics),words);
   if(p.process)$("piece").append(el("section",{className:"steps"},el("h3",{textContent:p.process.title}),...list(p.process.text).map(t=>el("p",{textContent:t})),
@@ -294,8 +299,11 @@ list(C.apps).slice(0,3).forEach((p,i)=>{const x=380+i*410,im=list(p.images);let 
   crt.setAttribute("aria-label","Look closely at "+p.title);
   const sign=place(el("div",{className:"sign",textContent:p.title}),x+22,178,296,68);
   const tape=p.video&&film(p.video,{preload:"none"}),reels=(tape?[null]:[]).concat(im);
-  const face=()=>{pic.hidden=!reels[n]&&!!tape;if(reels[n])pic.src=reels[n];if(tape){tape.hidden=!!reels[n];tape.hidden||!on||calm.matches?tape.pause():roll(tape)}};
-  let on=false;if(tape){crt.prepend(tape);tapes.push(v=>{on=v;face()});face()}
+  const face=()=>{pic.hidden=!reels[n]&&!!tape;if(reels[n])pic.src=reels[n];if(tape){tape.hidden=!!reels[n];if(tape.hidden||!on||!seen||calm.matches){tape.pause();stuck.delete(tape)}else{if(fresh){fresh=false;tape.currentTime=0}roll(tape)}}};
+  let on=false,seen=false,fresh=true;
+  if(tape){crt.prepend(tape);tapes.push(v=>{on=v;if(v)tape.preload="auto";else{fresh=true;n=0}face()});face();
+    watch(crt,v=>{if(v===seen)return;seen=v;if(!v)fresh=true;face()});
+    document.addEventListener("visibilitychange",()=>{if(!document.hidden)face()})}
   const next=()=>{if(!reels.length)return;n=(n+1)%reels.length;face();poke(crt);poke(stick)};
   const stick=place(el("button",{className:"stick",onclick:next},el("img",{src:"stick.webp?v=5",alt:""})),x+38,588,100,126);
   stick.setAttribute("aria-label","Next screen of "+p.title);
